@@ -1,0 +1,14 @@
+# Java
+BE/build/
+
+# Node
+FE/node_modules/
+FE/dist/
+
+# Vercel
+.vercel
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
